@@ -1,0 +1,113 @@
+body{
+    background-color: hsl(217, 54%, 11%);
+    display:flex;
+    align-items:center;
+    justify-content: center;
+    margin-top:190px;
+    
+    
+}
+.div1{
+width:300px;
+height:500px;
+background-color:hsl(216, 50%, 16%);
+padding:10px;
+ justify-content:space-between;
+  align-items:center;
+}
+
+.equilibrium1{
+    width:240px;
+    height:240px;
+    border-radius:10px;
+    margin-left:30px;
+    justify-content: center;
+    display:flex;
+}
+
+
+ .time{
+   margin-left:170px;
+  
+ }
+
+
+ .time ul,li{
+    list-style:none;
+    float:left;
+    color: hsl(178, 100%, 50%); 
+ }
+ 
+ .price ul,li{
+     list-style:none;
+    float:left;
+
+ }
+
+ .price{
+    margin-right:100px;
+    transform: translateX(-30px);
+    
+ }
+
+.li1{
+    color:hsl(215, 51%, 70%)
+}
+ h1{
+    color:white
+ }
+p{
+    color:hsl(215, 51%, 70%)
+}
+
+
+
+.avatar{
+    width:40px;
+   
+  transform: translateX(-120px);
+
+   
+   
+}
+
+    
+
+.pfp1{
+    width: 40px;
+    float:left;
+    list-style:none;
+     transform: translateX(-33px);
+    
+     
+     
+
+
+}
+   
+.li3{
+    float:left;
+    margin-left: -23px ;
+ transform: translatey(-1px);
+ 
+
+
+}
+span{
+    color:hsl(215, 51%, 70%);
+}
+.span1{
+    color:white
+}
+hr{
+    transform: translatey(-11px);
+    width:295px;
+    border-color:gray;
+    margin-left:6px;
+}
+.container ul,li{
+    transform: translatey(-9px);
+    
+}
+
+
